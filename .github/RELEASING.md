@@ -31,10 +31,6 @@ gh release edit v0.3.1 --draft=false \
   --repo tonghang-7/cz-desktop-notes
 ```
 
-在 WorkBuddy 会话里执行时，每条 gh 命令前加
-`env -u HTTPS_PROXY -u HTTP_PROXY -u https_proxy -u http_proxy -u ALL_PROXY -u all_proxy`，
-沙箱代理会让 gh 的 OAuth 轮询返回 502。你自己的终端不需要。
-
 ## 发布前必须核对的四项
 
 1. **附件字节数** = `npm run pack` 打印的大小（线上 `state` 要是 `uploaded`）
